@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vulto — Reclaim your time. Secure your legacy.</title>
-  <meta name="description" content="Vulto 1.2+: Link Grab (YouTube/Instagram MP3/MP4) · threat-aware compress · PDF↔DOCX (scanned pages) · Merge/Split · .vlt vault. Personal $19.99 · Business $34.99." />
+  <meta name="description" content="Vulto 1.2.7: fast Instagram Link Grab · YouTube MP3/MP4 · threat-aware compress · PDF↔DOCX · Merge/Split · .vlt vault. Personal $19.99 · Business $34.99." />
   <meta name="theme-color" content="#050505" />
   <link rel="icon" href="./assets/vulto-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -960,11 +960,15 @@
               h(
                 "p",
                 { className: "mt-3 text-white/45 text-xs md:text-sm max-w-lg leading-relaxed" },
-                "New in the latest build: ",
+                "New in ",
+                h("span", { className: "text-lime" }, RELEASE_TAG),
+                ": ",
                 h("span", { className: "text-magenta" }, "Link Grab"),
-                " (yt-dlp · MP3/MP4) · scanned ",
+                " — fast public ",
+                h("span", { className: "text-cyan" }, "Instagram"),
+                " reels (real filenames) + YouTube MP3/MP4 · scanned ",
                 h("span", { className: "text-cyan" }, "PDF ↔ DOCX"),
-                " · live download progress · Defender/ClamAV threat scan."
+                " · live progress · Defender/ClamAV threat scan."
               ),
               h(
                 "p",
@@ -972,7 +976,7 @@
                   className:
                     "mt-6 text-[10px] font-display tracking-[0.28em] uppercase text-lime/80",
                 },
-                `Downloads · ${downloadTag}${downloadTag !== RELEASE_TAG ? ` (newest available; ${RELEASE_TAG} building)` : ""} · `,
+                `Downloads · ${RELEASE_TAG}${downloadTag !== RELEASE_TAG ? ` · installers: ${downloadTag}` : ""} · `,
                 h(
                   "a",
                   {
@@ -1144,7 +1148,7 @@ TIER      :: Personal+ / active trial`
                 h(
                   "p",
                   { className: "text-sm text-white/60 leading-relaxed" },
-                  "Paste a YouTube or Instagram URL — save MP3 or MP4 to Downloads. Powered by yt-dlp + ffmpeg on your machine. Business tier."
+                  "Paste a YouTube or Instagram URL — save MP3 or MP4 to Downloads. Instagram public reels resolve in seconds; YouTube uses bundled yt-dlp + ffmpeg locally. Business tier."
                 )
               ),
               h(
