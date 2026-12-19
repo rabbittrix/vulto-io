@@ -165,6 +165,19 @@ CLI       :: --compress <path> · --extract <path>
 
 ---
 
+## 🔗 Link Grab (v1.2.11)
+
+| What | Detail |
+|------|--------|
+| **YouTube (public)** | No Google account — Vulto uses yt-dlp’s **auto player** + bundled **yt-dlp/ffmpeg** |
+| **YouTube (restricted)** | **Import cookies.txt** in the app, or save to `%LOCALAPPDATA%\Vulto\cookies.txt` |
+| **Instagram** | Fast public-reel path + yt-dlp fallback |
+| **Install** | Tools copy on first launch; see `LINK_GRAB_COOKIES.txt` in AppData for optional login help |
+
+“Please sign in” on a normal public link → update to the latest release (not a Vulto license issue).
+
+---
+
 ## 📥 Acquire
 
 Latest binaries: **[Releases](../../releases/latest)**  
