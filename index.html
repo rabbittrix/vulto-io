@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vulto — Reclaim your time. Secure your legacy.</title>
-  <meta name="description" content="Vulto 1.2.7: fast Instagram Link Grab · YouTube MP3/MP4 · threat-aware compress · PDF↔DOCX · Merge/Split · .vlt vault. Personal $19.99 · Business $34.99." />
+  <meta name="description" content="Vulto 1.2.8: bundled yt-dlp + ffmpeg · fast Instagram Link Grab · YouTube MP3/MP4 · threat-aware compress · PDF↔DOCX · Merge/Split · .vlt vault. Personal $19.99 · Business $34.99." />
   <meta name="theme-color" content="#050505" />
   <link rel="icon" href="./assets/vulto-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -149,7 +149,7 @@
       "https://raw.githubusercontent.com/rabbittrix/vulto-io/main/assets/pix_qr.png";
     // Site-hosted installers on the public repo (works even if Pages is on a private mirror).
     const PUBLIC_REPO = "rabbittrix/vulto-io";
-    const RELEASE_TAG = "v1.2.7";
+    const RELEASE_TAG = "v1.2.8";
     const RELEASES_INDEX = `https://github.com/${PUBLIC_REPO}/releases`;
     function releasesTagPage(tag) {
       return `${RELEASES_INDEX}/tag/${encodeURIComponent(tag)}`;
@@ -157,9 +157,9 @@
     // Installers live on GitHub Releases — not in the Pages tree (keeps the free site light).
     const RELEASE_DL = `https://github.com/${PUBLIC_REPO}/releases/download/${RELEASE_TAG}`;
     const SITE_DOWNLOADS = {
-      windows: `${RELEASE_DL}/Vulto_1.2.7_x64-setup.exe`,
-      windowsMsi: `${RELEASE_DL}/Vulto_1.2.7_x64_en-US.msi`,
-      linuxDeb: `${RELEASE_DL}/Vulto_1.2.7_amd64.deb`,
+      windows: `${RELEASE_DL}/Vulto_1.2.8_x64-setup.exe`,
+      windowsMsi: `${RELEASE_DL}/Vulto_1.2.8_x64_en-US.msi`,
+      linuxDeb: `${RELEASE_DL}/Vulto_1.2.8_amd64.deb`,
     };
 
     function pickAsset(assets, re) {
@@ -964,9 +964,11 @@
                 h("span", { className: "text-lime" }, RELEASE_TAG),
                 ": ",
                 h("span", { className: "text-magenta" }, "Link Grab"),
-                " — fast public ",
+                " — installers ship ",
+                h("span", { className: "text-cyan" }, "yt-dlp + ffmpeg"),
+                "; fast public ",
                 h("span", { className: "text-cyan" }, "Instagram"),
-                " reels (real filenames) + YouTube MP3/MP4 · scanned ",
+                " reels + YouTube MP3/MP4 · scanned ",
                 h("span", { className: "text-cyan" }, "PDF ↔ DOCX"),
                 " · live progress · Defender/ClamAV threat scan."
               ),
