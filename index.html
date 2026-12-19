@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vulto — Reclaim your time. Secure your legacy.</title>
-  <meta name="description" content="Vulto 1.2.9: bundled yt-dlp + ffmpeg · YouTube login cookies · fast Instagram Link Grab · MP3/MP4 · threat-aware compress · PDF↔DOCX · .vlt vault." />
+  <meta name="description" content="Vulto 1.2.10: Import cookies.txt in Link Grab · bundled yt-dlp + ffmpeg · YouTube/Instagram MP3/MP4 · threat-aware compress · PDF↔DOCX · .vlt vault." />
   <meta name="theme-color" content="#050505" />
   <link rel="icon" href="./assets/vulto-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -149,7 +149,7 @@
       "https://raw.githubusercontent.com/rabbittrix/vulto-io/main/assets/pix_qr.png";
     // Site-hosted installers on the public repo (works even if Pages is on a private mirror).
     const PUBLIC_REPO = "rabbittrix/vulto-io";
-    const RELEASE_TAG = "v1.2.9";
+    const RELEASE_TAG = "v1.2.10";
     const RELEASES_INDEX = `https://github.com/${PUBLIC_REPO}/releases`;
     function releasesTagPage(tag) {
       return `${RELEASES_INDEX}/tag/${encodeURIComponent(tag)}`;
@@ -157,9 +157,9 @@
     // Installers live on GitHub Releases — not in the Pages tree (keeps the free site light).
     const RELEASE_DL = `https://github.com/${PUBLIC_REPO}/releases/download/${RELEASE_TAG}`;
     const SITE_DOWNLOADS = {
-      windows: `${RELEASE_DL}/Vulto_1.2.9_x64-setup.exe`,
-      windowsMsi: `${RELEASE_DL}/Vulto_1.2.9_x64_en-US.msi`,
-      linuxDeb: `${RELEASE_DL}/Vulto_1.2.9_amd64.deb`,
+      windows: `${RELEASE_DL}/Vulto_1.2.10_x64-setup.exe`,
+      windowsMsi: `${RELEASE_DL}/Vulto_1.2.10_x64_en-US.msi`,
+      linuxDeb: `${RELEASE_DL}/Vulto_1.2.10_amd64.deb`,
     };
 
     function pickAsset(assets, re) {
