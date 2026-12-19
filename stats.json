@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-10T02:07:21.947Z",
-  "last_download_at": "2026-12-09T09:01:33.470Z",
-  "total": 50,
+  "updated_at": "2026-12-19T20:47:28.224Z",
+  "last_download_at": "2026-12-19T20:47:28.224Z",
+  "total": 76,
   "by_version": {
-    "v1.2.6": 9,
-    "v1.2.4": 6,
-    "v1.2.3": 2,
-    "v1.2.2": 7,
-    "v1.0.1": 11,
-    "v1.0.0": 15
+    "v1.2.7": 5,
+    "v1.2.6": 13,
+    "v1.2.4": 9,
+    "v1.2.3": 5,
+    "v1.2.2": 10,
+    "v1.0.1": 15,
+    "v1.0.0": 19
   },
   "source": "github-releases",
   "note": "Counts from GitHub Releases assets. last_download_at advances when total increases between polls."
